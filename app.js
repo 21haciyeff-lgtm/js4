@@ -1,20 +1,24 @@
-let tarix = prompt("DOgum tarxinizi zehmet olmasa  mes(2025.12.05)kimi qeyd edin");
+document.addEventListener("keyup",(e)=>{
+    console.log(e.key)
+});
+let form=document.querySelector("#form");
+form.addEventListener("enter",(e)=>{
+    e.preventDefault();
+    let parol=document.querySelector("#parol").value;
+    if(parol.length>5){
+        console.log("Icaze verildi");
+    }else{
+        console.log("Giris qadagandir!")
+    }
 
-let [il, ay, gun] = tarix.split(".");
+});
+let myform=document.querySelector("#myform");
+myform.addEventListener("comment",(e)=>{
+    e.preventDefault();
+    let name=document.querySelector("#name").value;
+    let comment=document.querySelector("#comment").value;
+    console.log("Ad:" ,name)
+    console.log("Şerh:",comment)
+    
 
-let aylar = {
-  "01": "yanvar",
-  "02": "fevral",
-  "03": "mart",
-  "04": "aprel",
-  "05": "may",
-  "06": "iyun",
-  "07": "iyul",
-  "08": "avqust",
-  "09": "sentyabr",
-  "10": "oktyabr",
-  "11": "noyabr",
-  "12": "dekabr"
-};
-
-console.log(`${Number(gun)} ${aylar[ay]} ${il}-ci il`);
+});
